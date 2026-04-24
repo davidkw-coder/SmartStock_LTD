@@ -40,6 +40,7 @@ app.use('/api/suppliers', require('./routes/supplierRoutes'));
 app.use('/api/stock', require('./routes/stockEntryRoutes'));
 app.use('/api/sales', require('./routes/saleRoutes'));
 app.use('/api/reports', require('./routes/reportRoutes'));
+app.use('/api/users', require('./routes/userRoutes'));
 
 // ── 404 Handler ───────────────────────────────────────────────────────────
 app.use((req, res) => {
